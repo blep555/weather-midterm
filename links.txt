@@ -1,0 +1,5 @@
+﻿مخزن عمومی پروژه
+https://github.com/blep555/weather-midterm
+
+وبگاه پروژه
+https://blep555.github.io/weather-midterm/
