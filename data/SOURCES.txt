@@ -1,0 +1,54 @@
+منابع داده و تصاویر
+نام‌های جغرافیایی ایران از GeoNames استخراج و بر اساس نام‌های جایگزین و مختصات بهینه شده‌اند.
+https://www.geonames.org/export/
+https://download.geonames.org/export/dump/IR.zip
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+عکس‌های همراه پروژه برای نمایش وب تغییر اندازه یافته و به WebP تبدیل شده‌اند. هر عکس با مجوز درج‌شده منتشر می‌شود.
+
+برج آزادی — Motahareh Farahani
+https://commons.wikimedia.org/wiki/File:Tehran-Azadi-Tower.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+ائل‌گلی تبریز — Safa.daneshvar
+https://commons.wikimedia.org/wiki/File:040315-ilgoli-IMG_7558-2.jpg
+CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+حیاط مسجد نصیرالملک — Valdemar Bednarz
+https://commons.wikimedia.org/wiki/File:Nasir-ol-Molk_Mosque_(Shiraz),_Iran_1999_VB_02.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+مسجد جامع ارومیه — Vivas
+https://commons.wikimedia.org/wiki/File:Jame_mosque-Urmia_(2).JPG
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+
+ساحل نخل‌ناخدا — Hasanbardal
+https://commons.wikimedia.org/wiki/File:BandarAbbas-Landscape.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+پل سفید و رود کارون — Elph
+https://commons.wikimedia.org/wiki/File:Ahvaz_White_Bridge.JPG
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+
+کوه‌های مریخی چابهار — Beluchistan
+https://commons.wikimedia.org/wiki/File:Martian_Mountains,_Chabahar.jpg
+CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+
+برج توکیو — David Kernan
+https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+
+خط آسمان منهتن — Bruce Emmerling
+https://commons.wikimedia.org/wiki/File:New_York_City_Skyline_at_Dusk.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+نماهای جغرافیایی
+تصویر هوایی کالیفرنیا پاینز: USGS National Map / USDA National Agriculture Imagery Program. برش در مرکز 41.40989, -120.67913 و تبدیل به WebP.
+https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer
+
+تصویر ماهواره‌ای آنلاین: NASA Global Imagery Browse Services؛ Landsat WELD، لایهٔ True Color Global Annual، 2000-12-01.
+https://www.earthdata.nasa.gov/data/tools/gibs
+https://lpdaac.usgs.gov/documents/2086/GWELD_User_Guide_V32.pdf
+
+نمای منطقه‌ای آفلاین: Blue Marble Next Generation with Topography and Bathymetry، NASA Earth Observatory، ژانویهٔ ۲۰۰۴، با بازنمونه‌گیری و بخش‌بندی برای وب.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/

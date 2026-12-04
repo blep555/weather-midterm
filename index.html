@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="وضعیت فعلی هوا و پیش‌بینی هفت‌روزهٔ شهرها">
+  <meta name="theme-color" content="#172d3a">
+  <title>هوای شهر من</title>
+  <link rel="dns-prefetch" href="//fa.wikipedia.org">
+  <link rel="dns-prefetch" href="//en.wikipedia.org">
+  <link rel="preconnect" href="https://commons.wikimedia.org" crossorigin>
+  <link rel="preconnect" href="https://thumb.wikimedia.org">
+  <link rel="icon" href="assets/weather.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="data/city-photos.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <img id="city-background" class="city-background" alt="" aria-hidden="true" hidden>
+  <div class="dashboard">
+    <header class="masthead">
+      <div class="brand">
+        <img src="assets/weather.svg" width="40" height="40" alt="">
+        <span>هوای شهر من</span>
+      </div>
+      <button class="unit-toggle" id="unit-toggle" type="button" aria-label="واحد سلسیوس فعال است. تغییر به فارنهایت">
+        <span class="unit-label is-active" data-unit="c" aria-hidden="true">°C</span>
+        <span class="unit-label" data-unit="f" aria-hidden="true">°F</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="search-section" aria-label="جست‌وجو و انتخاب شهر">
+        <form class="search-form" id="search-form" role="search" novalidate>
+          <label class="sr-only" for="city-input">نام شهر</label>
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.3"></circle><path d="m16 16 4 4"></path>
+          </svg>
+          <input id="city-input" name="city" type="search" placeholder="نام شهر، فارسی یا انگلیسی" autocomplete="off" aria-describedby="search-message">
+          <button id="search-button" class="search-button" type="submit">جست‌وجو</button>
+        </form>
+
+        <div class="message-area">
+          <p class="search-message" id="search-message" role="status" aria-live="polite" aria-atomic="true"></p>
+          <button id="forecast-retry" class="forecast-retry" type="button" hidden>تلاش دوباره</button>
+        </div>
+
+        <section id="city-picker" class="city-picker" aria-labelledby="results-heading" hidden>
+          <h2 id="results-heading">شهر مورد نظر را انتخاب کنید</h2>
+          <ul id="city-results" class="city-results"></ul>
+        </section>
+
+        <section class="recent" id="recent" aria-labelledby="recent-heading" hidden>
+          <h2 id="recent-heading">شهرهای اخیر</h2>
+          <ul id="recent-cities" class="recent-cities"></ul>
+        </section>
+      </section>
+
+      <div id="weather-view">
+        <section class="hero hero--intro" id="current-card" aria-labelledby="hero-title">
+          <div class="hero-intro" id="intro">
+            <div class="intro-icon" aria-hidden="true">
+              <svg viewBox="0 0 72 72" fill="none">
+                <circle cx="43" cy="27" r="12" fill="#ffca91"/>
+                <path d="M43 7v5m20 15h-5m-2-14-4 4" stroke="#ffe0aa" stroke-linecap="round" stroke-width="2.4"/>
+                <path d="M20 53a9 9 0 0 1-1-18 13 13 0 0 1 24.7 2.4h1.7A7.8 7.8 0 0 1 45.4 53Z" fill="#eefaff" stroke="#fff9f0" stroke-width="1.4"/>
+              </svg>
+            </div>
+            <h1 id="hero-title">هوا چطور است؟</h1>
+            <p>شهر را جست‌وجو کنید و هوای فعلی و پیش‌بینی هفت‌روزه را ببینید.</p>
+          </div>
+
+          <div class="current" id="current" hidden>
+            <div class="current-summary">
+              <p class="update-time" id="update-time"></p>
+              <h1 id="city-name"></h1>
+              <p class="country" id="city-country"></p>
+              <p class="condition" id="current-condition"></p>
+            </div>
+            <div class="current-reading">
+              <div id="current-emblem" class="current-emblem" aria-hidden="true"></div>
+              <div class="main-temperature" id="current-temperature"></div>
+            </div>
+            <div class="current-aside">
+              <dl class="metrics" id="current-metrics"></dl>
+              <span class="daylight" id="daylight" hidden></span>
+            </div>
+          </div>
+        </section>
+
+        <p class="source-note" id="source-note" hidden></p>
+
+        <section class="forecast" id="forecast" aria-labelledby="forecast-heading" hidden>
+          <h2 id="forecast-heading">پیش‌بینی هفت روز</h2>
+          <ul class="forecast-grid" id="forecast-grid"></ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">منبع داده‌های هواشناسی</a>
+      <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">منبع نام شهرها</a>
+      <span class="photo-credit" id="photo-credit" hidden></span>
+    </footer>
+  </div>
+</body>
+</html>
